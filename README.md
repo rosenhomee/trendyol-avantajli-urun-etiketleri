@@ -22,3 +22,12 @@ Yayın sürümü index.html içinde CSS, hesaplama ve Excel kitaplığını bar�
 GitHub Pages: Settings → Pages → Deploy from a branch → main → /(root).
 
 Excel kitaplığı: SheetJS CE 0.20.3, Apache 2.0. Lisans: SHEETJS-LICENSE.txt. Kaynak: https://sheetjs.com/
+
+
+## Güncellenen kategori ve Excel kuralları
+
+2- ile başlayan modeller ve ilk tire öncesindeki bölümü ARTE veya DS ile başlayan modeller ARTE sayılır. ARTE maliyeti hepsine uygulanır; eski kategori maliyetlerinden otomatik aktarım yapılmaz.
+
+Excel indirme ekran filtrelerinden bağımsız tüm satırları içerir. Özgün sütunlar ve sıraları korunur; hesaplama sonuçları sağ tarafa eklenir. XLSX dosyasında özgün dosya bileşenleri korunur, yalnızca seçilen sayfaya sonuç hücreleri ve sayı biçimleri eklenir. Diğer sayfalar değişmez. XLS/CSV girişleri XLSX olarak dışa aktarılır. Tekrarlanan indirmeler özgün yüklemeden üretilir.
+
+ZIP işlemleri için fflate 0.8.2 (MIT) kullanılır.
